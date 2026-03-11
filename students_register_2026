@@ -1,0 +1,17 @@
+ #Student register
+students = ["Cecilia", "Brenda", "Sambulo", "Thabo", "Musa"]
+
+name = input("Enter student name: ")
+
+if name not in students:
+    print("This person is not found in this register.")
+    add = input("Do you want to add the student? (yes/no): ")
+    
+    if add.lower() == "yes":
+        students.append(name)
+        print(name, "has been added to the register.")
+else:
+    status = input("Is the student Present or Absent? ")
+    print(name, "is marked", status)
+
+    print("Current register:", students)
